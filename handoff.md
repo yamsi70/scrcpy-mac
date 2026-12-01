@@ -1,0 +1,19 @@
+## 2026-12-01 - scrcpy Mac 배포 파일 추가
+- 요청:
+  - 다른 Mac에서 사용할 scrcpy 앱을 전용 GitHub 저장소에 올립니다.
+- 작업 내용:
+  - Intel 및 Apple Silicon용 scrcpy와 adb를 포함하고 한글 물리 키보드 입력을 설정한 앱, 실행 스크립트와 사용 안내를 준비했습니다.
+- 수정 파일:
+  - Scrcpy-Portable-Mac.zip
+  - portable.applescript
+  - README.md
+  - handoff.md
+- 현재 상태:
+  - scrcpy 5.0.1 배포본입니다. 앱은 Apple 개발자 서명 및 공증을 받지 않았습니다.
+- 검증:
+  - ZIP 무결성, 공식 scrcpy 배포본 해시, Intel용 scrcpy와 adb 버전 실행을 확인했습니다.
+  - Apple Silicon Mac과 이 배포본의 실제 기기 연결은 확인하지 않았습니다.
+- 남은 작업:
+  - 다른 Mac과 태블릿에서 앱을 실행해 한글 입력을 확인합니다.
+- 주의:
+  - 인증 정보 등 민감정보를 저장소에 기록하지 않습니다.
